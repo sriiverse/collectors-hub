@@ -110,18 +110,15 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 
 | Command | Description |
 |---|---|
-| 
-pm run dev | Start Vite dev server with HMR |
-| 
-pm run build | TypeScript compile + production bundle |
-| 
-pm run preview | Preview production build locally |
+| `npm run dev` | Start Vite dev server with HMR |
+| `npm run build` | TypeScript compile + production bundle |
+| `npm run preview` | Preview production build locally |
 
 ---
 
 ## Project Structure
 
-`
+```text
 collectors-hub/
 ├── public/                  # Static assets (favicon.svg)
 ├── src/
@@ -175,7 +172,7 @@ collectors-hub/
 ├── tailwind.config.ts
 ├── vite.config.ts
 └── tsconfig.json
-`
+```
 
 ---
 
@@ -184,11 +181,11 @@ collectors-hub/
 ### Colour Palette
 | Token | Value | Usage |
 |---|---|---|
-| rand-500 | #6366f1 | Primary accent, CTAs, active states |
-| rand-600 | #4f46e5 | Hover states |
-| zinc-950 | #09090b | Page background (dark) |
-| zinc-900 | #18181b | Surface background (dark) |
-| zinc-800 | #27272a | Borders, dividers (dark) |
+| `brand-500` | `#6366f1` | Primary accent, CTAs, active states |
+| `brand-600` | `#4f46e5` | Hover states |
+| `zinc-950` | `#09090b` | Page background (dark) |
+| `zinc-900` | `#18181b` | Surface background (dark) |
+| `zinc-800` | `#27272a` | Borders, dividers (dark) |
 
 ### Typography
 - **Body**: Inter (300–700)
@@ -199,7 +196,7 @@ collectors-hub/
 - **Stagger grid loads**: 50ms delay between children for cascade effect
 - **Spring sidebar**: stiffness: 300, damping: 30
 - **Page transitions**: 350ms cubic-bezier(0.16, 1, 0.3, 1) fade-up
-- **Hover lifts**: 	ranslateY(-2px) with shadow upgrade
+- **Hover lifts**: `translateY(-2px)` with shadow upgrade
 - **Reduced motion**: Respects prefers-reduced-motion
 
 ---
